@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 150" role="img" aria-labelledby="title desc">
+<title id="title">TEE MOTORS</title><desc id="desc">TEE MOTORS automotive logo with a streamlined car silhouette and red and charcoal wordmark.</desc>
+<g fill="none" stroke="#c92b2b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+<path d="M18 67h25l22-27c7-9 17-14 29-14h82c13 0 24 6 32 16l20 25h18"/>
+<path d="M35 67v12h16m178-12v12h-17"/>
+</g>
+<path d="M77 64l19-24c4-5 10-8 17-8h76c8 0 14 4 19 10l17 22H77z" fill="#17191c"/>
+<path d="M112 38h35v24h-52zM155 38h32c5 0 9 2 13 7l13 17h-58z" fill="#fff"/>
+<circle cx="91" cy="80" r="10" fill="#17191c"/><circle cx="91" cy="80" r="4" fill="#c92b2b"/><circle cx="211" cy="80" r="10" fill="#17191c"/><circle cx="211" cy="80" r="4" fill="#c92b2b"/>
+<path d="M253 26v74" stroke="#c92b2b" stroke-width="3"/>
+<text x="276" y="82" font-family="Arial,Helvetica,sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="#17191c">TEE</text>
+<text x="389" y="82" font-family="Arial,Helvetica,sans-serif" font-size="60" font-weight="900" letter-spacing="-2" fill="#c92b2b">MOTORS</text>
+<path d="M278 96h322" stroke="#c92b2b" stroke-width="3"/>
+<text x="279" y="119" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="700" letter-spacing="2.8" fill="#55585c">GERMAN &amp; JAPANESE VEHICLE SPECIALISTS</text>
+</svg>

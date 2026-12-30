@@ -12,3 +12,13 @@
 .links.mobile-open{display:flex;position:absolute;top:70px;left:0;right:0;background:#fff;padding:18px;flex-direction:column;gap:18px;border-bottom:1px solid #ddd;z-index:9}
 .car .pad{min-height:0}
 }
+
+.gallery-section{background:#f4f3f0}
+.photo-grid{display:grid;grid-template-columns:1.35fr 1fr 1fr;grid-auto-rows:230px;gap:16px;margin-top:32px}
+.photo{position:relative;margin:0;overflow:hidden;background:#171717;min-width:0}
+.photo-wide{grid-row:span 2}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+.photo:hover img{transform:scale(1.04)}
+.photo figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 14px;background:linear-gradient(transparent,rgba(0,0,0,.8));color:#fff;font:700 16px 'Barlow Condensed';letter-spacing:1.5px}
+.car img{object-fit:cover}
+@media(max-width:760px){.photo-grid{grid-template-columns:1fr 1fr;grid-auto-rows:175px;gap:10px}.photo-wide{grid-column:1/-1;grid-row:auto}.photo figcaption{font-size:13px;padding:25px 10px 10px}}
